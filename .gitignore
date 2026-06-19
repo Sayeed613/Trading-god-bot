@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environments
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated sample data (can be recreated with generate_sample_data.py)
+data/sample/xauusd_4h_sample.csv
+
+# OS
+.DS_Store
+Thumbs.db
